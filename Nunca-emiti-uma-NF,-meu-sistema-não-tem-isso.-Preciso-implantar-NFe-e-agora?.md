@@ -1,5 +1,5 @@
 Breve descrição do problema que você vai encontrar pela frente:
-"_O projeto da NF-e deveria servir para facilitar a vida de todos e do governo_", mas infelizmente o governo tem aproveitado o projeto para exigir cada vez mais informações por parte do contribuinte. 
+"_O projeto da NF-e deveria servir para facilitar a vida de todos e do governo_", mas infelizmente o governo tem aproveitado o projeto para exigir mais e mais informações por parte do contribuinte. 
 Infelizmente não podemos mudar isso e o caminho para entender o projeto da NFe, como desenvolvedor, não é outro senão estudar bastante o projeto nacional da NFe.
 
 # **Por onde começar?**
