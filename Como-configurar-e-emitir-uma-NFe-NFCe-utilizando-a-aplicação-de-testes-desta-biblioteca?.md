@@ -1,0 +1,1 @@
+https://github.com/adeniltonbs/Zeus.Net.NFe.NFCe/issues/114
